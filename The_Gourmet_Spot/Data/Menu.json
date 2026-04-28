@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Pizza",
+    "price": 250,
+    "ingredients": {
+      "flour": 2,
+      "cheese": 1,
+      "tomato": 2
+    }
+  },
+  {
+    "name": "Chicken Curry",
+    "price": 300,
+    "ingredients": {
+      "chicken": 2,
+      "spices": 1,
+      "tomato": 1
+    }
+  },
+  {
+    "name": "Pasta",
+    "price": 230,
+    "ingredients": {
+      "chicken": 0,
+      "spices": 0
+      
+    }
+  }
+]
