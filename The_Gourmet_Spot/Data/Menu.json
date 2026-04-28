@@ -21,9 +21,8 @@
     "name": "Pasta",
     "price": 230,
     "ingredients": {
-      "chicken": 0,
-      "spices": 0
-      
+      "chicken": 2,
+      "spices": 1
     }
   }
 ]
